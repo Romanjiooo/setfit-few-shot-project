@@ -110,7 +110,6 @@ def load_encoder(train_texts, y_train, device, seed=42):
         )
         model = SentenceTransformer(str(folder / "encoder"), device=device)
         history = json.loads((folder / "history.json").read_text())
-        print("Загружен дообученный энкодер из кеша")
     else:
         model, history = train_encoder(train_texts, y_train, device, seed)
         folder.mkdir(parents=True, exist_ok=True)
