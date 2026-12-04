@@ -6,8 +6,8 @@
 
 ## Вклад участников
 
-| Участник | Часть работы | Материалы |
+| Участник | Часть работы | Ноутбуки |
 | --- | --- | --- |
-| Мурысев Р.В. | Реализация SetFit на AG News, сравнение AdamW и Muon | [Baseline](murysev/setfit_baseline.ipynb), [Muon](murysev/setfit_muon.ipynb) |
+| Мурысев Р. | Реализация SetFit на AG News, сравнение AdamW и Muon | [Baseline](murysev/setfit_baseline.ipynb), [Muon](murysev/setfit_muon.ipynb) |
 | Чернев Н. | Классификация по центрам классов, сравнение с логистической регрессией | [Центры классов](chernev/setfit_centroids.ipynb) |
 | Кравченко А. | Обучение на названиях рубрик и слияние весов SLERP | [Ветвь рубрик](kravchenko/setfit_label_branch_report.ipynb) |
